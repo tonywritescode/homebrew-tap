@@ -1,27 +1,27 @@
 class Pace < Formula
-  desc "Runs Pace SI tickets on your machine with your own Claude or Gemini"
+  desc "Runs Pace SI tickets on your machine with your own coding agents"
   homepage "https://trypace.si"
-  version "0.1.0"
+  version "0.1.2"
 
   on_macos do
     on_arm do
       url "https://github.com/tonywritescode/pace-releases/releases/download/pace-v#{version}/pace_#{version}_darwin_arm64.tar.gz"
-      sha256 "2a975153536576a1d4afda84ffe6f38f4a0d409d9a833765645395e02c59ca91"
+      sha256 "972184ccdfdbb92afdfa4cd6eef854eaefbe7b78cf4cb53eadd819c69dd6ea1d"
     end
     on_intel do
       url "https://github.com/tonywritescode/pace-releases/releases/download/pace-v#{version}/pace_#{version}_darwin_amd64.tar.gz"
-      sha256 "d8220665cbd9c183f8547ab1c8ed5a58bdb5c8f766e1918779766332cb17fc5c"
+      sha256 "80ff0f0108eeba77f66df36563840a12c38e29319e1e75b995f494d443947f5e"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/tonywritescode/pace-releases/releases/download/pace-v#{version}/pace_#{version}_linux_arm64.tar.gz"
-      sha256 "49a196e688cf249f46a37df6f30093d33e9fa7e7967cf6e1e8b1473adcdbd9e3"
+      sha256 "3c970d72e9ed2fdb4e6e5ce84f3184818e005eff444ac571040d34f1ef83d70f"
     end
     on_intel do
       url "https://github.com/tonywritescode/pace-releases/releases/download/pace-v#{version}/pace_#{version}_linux_amd64.tar.gz"
-      sha256 "2b4e2ec1e04304c3fd1a90fe3bd2c723e5be0e24dc66f52929e9875f580f543b"
+      sha256 "ee09100158195d84363b1568481abd538bda49b994947d22b0f625b87c4032dc"
     end
   end
 
